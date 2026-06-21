@@ -1,0 +1,182 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_source_analysis",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 40,
+    "uiRoutesDetected": 6,
+    "pagesAnalyzed": 7,
+    "message": "Generated from deep source analysis: 40 API endpoint(s), 6 UI route(s), 7 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "Navigate to / and verify page content renders correctly",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/"
+        }
+      ],
+      "component": "Navigate"
+    },
+    {
+      "name": "Verify /admin displays heading Admin Dashboard",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/admin"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Admin Dashboard"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Welcome, {username}!"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"Home\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Exception"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "ID"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Username"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Roles"
+        }
+      ],
+      "component": "AdminPanel"
+    },
+    {
+      "name": "Verify /forms/:formid/questions displays heading Questionnaire",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/forms/:formid/questions",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/forms/:formid/questions"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Questionnaire"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Your Profile"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"OK\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Exception"
+        }
+      ],
+      "component": "QuestionForm"
+    },
+    {
+      "name": "Verify /home displays heading Welcome, {username}!",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/home",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Welcome, {username}!"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Available Questionnaires"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"Logout\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Exception"
+        }
+      ],
+      "component": "HomePage"
+    },
+    {
+      "name": "Navigate to /login and verify page content renders correctly",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/login",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login"
+        }
+      ],
+      "component": "Navigate"
+    },
+    {
+      "name": "Navigate to /register and verify page content renders correctly",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/register",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/register"
+        }
+      ],
+      "component": "Navigate"
+    }
+  ]
+}

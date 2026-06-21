@@ -1,0 +1,624 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "REACT_UI",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": "REACT",
+      "hasUi": true,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.example.backend"
+    },
+    "recommendedFunctionalTools": [
+      "PLAYWRIGHT"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/admin/users",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/admin/users",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/admin/users/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/admin/users/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/forms",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/admin/forms",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/admin/forms/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/admin/forms/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/forms/{formId}/questions",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/admin/forms/{formId}/questions",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/admin/forms/{formId}/questions/{questionId}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/admin/forms/{formId}/questions/{questionId}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/answers",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/admin/answers",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/admin/answers/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/admin/answers/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/answers/",
+        "source_file": "AnswerController.java",
+        "controller": "AnswerController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/answers/my-answers",
+        "source_file": "AnswerController.java",
+        "controller": "AnswerController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/answers/",
+        "source_file": "AnswerController.java",
+        "controller": "AnswerController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/auth/signin",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/auth/signup",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/chatbot/chat",
+        "source_file": "ChatController.java",
+        "controller": "ChatController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/chat/messages/my-messages",
+        "source_file": "ChatController.java",
+        "controller": "ChatController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/chat/messages/my-messages",
+        "source_file": "ChatController.java",
+        "controller": "ChatController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/",
+        "source_file": "FormController.java",
+        "controller": "FormController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/{id}",
+        "source_file": "FormController.java",
+        "controller": "FormController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/forms/",
+        "source_file": "FormController.java",
+        "controller": "FormController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/forms/{id}",
+        "source_file": "FormController.java",
+        "controller": "FormController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/forms/{id}",
+        "source_file": "FormController.java",
+        "controller": "FormController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/{formId}/questions/pagination-options",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/{formId}/questions/paginated",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/{formId}/questions/page",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/{formId}/questions/",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "POST",
+        "path": "/api/forms/{formId}/questions/",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/forms/{formId}/questions/{questionId}",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/forms/{formId}/questions/{questionId}",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/forms/{formId}/questions/{questionId}",
+        "source_file": "QuestionController.java",
+        "controller": "QuestionController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/test/all",
+        "source_file": "TestController.java",
+        "controller": "TestController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/test/user",
+        "source_file": "TestController.java",
+        "controller": "TestController",
+        "route_type": "rest_api"
+      },
+      {
+        "method": "GET",
+        "path": "/api/test/admin",
+        "source_file": "TestController.java",
+        "controller": "TestController",
+        "route_type": "rest_api"
+      }
+    ],
+    "uiRoutes": [
+      {
+        "route": "/",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "component": "Navigate"
+      },
+      {
+        "route": "/admin",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "component": "AdminPanel"
+      },
+      {
+        "route": "/forms/:formid/questions",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "component": "QuestionForm"
+      },
+      {
+        "route": "/home",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "component": "HomePage"
+      },
+      {
+        "route": "/login",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "component": "Navigate"
+      },
+      {
+        "route": "/register",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "component": "Navigate"
+      }
+    ],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 60520,
+      "baseUrl": "http://localhost:60520"
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 40,
+      "uiRoutesDetected": 6,
+      "pagesAnalyzed": 7,
+      "message": "Generated from deep source analysis: 40 API endpoint(s), 6 UI route(s), 7 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "Navigate to / and verify page content renders correctly",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/"
+          }
+        ],
+        "component": "Navigate"
+      },
+      {
+        "name": "Verify /admin displays heading Admin Dashboard",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Admin Dashboard"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Welcome, {username}!"
+          },
+          {
+            "type": "click",
+            "locator": "button:has-text(\"Home\"), input[type=submit], button"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "table"
+          },
+          {
+            "type": "assert_visible",
+            "text": "ID"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Username"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Roles"
+          }
+        ],
+        "component": "AdminPanel"
+      },
+      {
+        "name": "Verify /forms/:formid/questions displays heading Questionnaire",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/forms/:formid/questions",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/forms/:formid/questions"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Questionnaire"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Your Profile"
+          },
+          {
+            "type": "click",
+            "locator": "button:has-text(\"OK\"), input[type=submit], button"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          }
+        ],
+        "component": "QuestionForm"
+      },
+      {
+        "name": "Verify /home displays heading Welcome, {username}!",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/home",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/home"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Welcome, {username}!"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Available Questionnaires"
+          },
+          {
+            "type": "click",
+            "locator": "button:has-text(\"Logout\"), input[type=submit], button"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          }
+        ],
+        "component": "HomePage"
+      },
+      {
+        "name": "Navigate to /login and verify page content renders correctly",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/login",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/login"
+          }
+        ],
+        "component": "Navigate"
+      },
+      {
+        "name": "Navigate to /register and verify page content renders correctly",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/register",
+        "source_file": "App.jsx",
+        "page_type": "spa_route",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/register"
+          }
+        ],
+        "component": "Navigate"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "playwright/functional.spec.ts",
+    "playwright/package.json",
+    "playwright/playwright.config.ts"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "external_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=60520",
+    "runnerCommands": [
+      {
+        "tool": "PLAYWRIGHT",
+        "command": "docker run --rm -v C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests:/work -w /work/playwright mcr.microsoft.com/playwright npx playwright test --reporter=html,junit"
+      }
+    ],
+    "baseUrl": "http://localhost:60520",
+    "containerBaseUrl": "http://host.docker.internal:60520",
+    "message": "External validation mode \u2014 the application will be built, started on a dynamic port, and real test runners will execute against the live app."
+  },
+  "execution": {
+    "status": "failed",
+    "message": "External validation (no-server server on http://localhost:60520): 9 tests run, 0 passed, 9 failed.",
+    "startup": {
+      "required": false,
+      "started": false,
+      "server_type": "none"
+    },
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "cmd": [
+          "C:\\Windows\\system32\\cmd.exe",
+          "/c",
+          "C:\\Program Files\\nodejs\\npx.CMD",
+          "playwright",
+          "test",
+          "--reporter=html,junit",
+          "--browser=chromium"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 33.467,
+        "output": "g) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Home Page \u203a /home displays heading Welcome, {username}! page renders correctly\" classname=\"functional.spec.ts\" time=\"2.684\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:55:7 \u203a Home Page \u203a /home displays heading Welcome, {username}! page renders correctly \n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\n    Call log:\n      - navigating to \"http://localhost:60520/home\", waiting until \"load\"\n\n\n      49 | test.describe('Home Page', () => {\n      50 |   test.beforeEach(async ({ page }) => {\n    > 51 |     await page.goto(`${baseUrl}/home`);\n         |                ^\n      52 |     await page.waitForLoadState('networkidle');\n      53 |   });\n      54 |\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:51:16\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Home Page \u203a form submission works correctly\" classname=\"functional.spec.ts\" time=\"2.729\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:60:7 \u203a Home Page \u203a form submission works correctly \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\n    Call log:\n      - navigating to \"http://localhost:60520/home\", waiting until \"load\"\n\n\n      49 | test.describe('Home Page', () => {\n      50 |   test.beforeEach(async ({ page }) => {\n    > 51 |     await page.goto(`${baseUrl}/home`);\n         |                ^\n      52 |     await page.waitForLoadState('networkidle');\n      53 |   });\n      54 |\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:51:16\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Navigate to /login and verify page content renders correctly\" classname=\"functional.spec.ts\" time=\"2.695\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/login\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:66:5 \u203a Navigate to /login and verify page content renders correctly \n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/login\n    Call log:\n      - navigating to \"http://localhost:60520/login\", waiting until \"load\"\n\n\n      65 | });\n      66 | test('Navigate to /login and verify page content renders correctly', async ({ page }) => {\n    > 67 |   const response = await page.goto(`${baseUrl}/login`);  \n         |                               ^\n      68 |   expect(response).not.toBeNull();  \n      69 |   expect(response!.status()).toBeLessThan(500);  \n      70 |   await page.waitForLoadState('networkidle');\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:67:31\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Navigate to /register and verify page content renders correctly\" classname=\"functional.spec.ts\" time=\"2.707\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/register\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:72:5 \u203a Navigate to /register and verify page content renders correctly \n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/register\n    Call log:\n      - navigating to \"http://localhost:60520/register\", waiting until \"load\"\n\n\n      71 | });\n      72 | test('Navigate to /register and verify page content renders correctly', async ({ page }) => {\n    > 73 |   const response = await page.goto(`${baseUrl}/register`);  \n         |                               ^\n      74 |   expect(response).not.toBeNull();  \n      75 |   expect(response!.status()).toBeLessThan(500);  \n      76 |   await page.waitForLoadState('networkidle');\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:73:31\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n</testsuite>\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "output_tail": ";  \n      75 |   expect(response!.status()).toBeLessThan(500);  \n      76 |   await page.waitForLoadState('networkidle');\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:73:31\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n</testsuite>\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "tests_run": 9,
+        "tests_passed": 0,
+        "tests_failed": 9,
+        "executed": true,
+        "status": "failed",
+        "report_available": true,
+        "report_tool": "playwright"
+      }
+    ],
+    "tests_run": 9,
+    "tests_passed": 0,
+    "tests_failed": 9,
+    "execution_mode": "external_validation",
+    "base_url": "http://localhost:60520",
+    "server_type": "no-server"
+  },
+  "executionDetails": {
+    "status": "failed",
+    "tests_run": 9,
+    "tests_passed": 0,
+    "tests_failed": 9,
+    "message": "External validation (no-server server on http://localhost:60520): 9 tests run, 0 passed, 9 failed.",
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "cmd": [
+          "C:\\Windows\\system32\\cmd.exe",
+          "/c",
+          "C:\\Program Files\\nodejs\\npx.CMD",
+          "playwright",
+          "test",
+          "--reporter=html,junit",
+          "--browser=chromium"
+        ],
+        "exit_code": 1,
+        "timed_out": false,
+        "duration_sec": 33.467,
+        "output": "g) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-QuestionForm-Page-form-submission-works-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Home Page \u203a /home displays heading Welcome, {username}! page renders correctly\" classname=\"functional.spec.ts\" time=\"2.684\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:55:7 \u203a Home Page \u203a /home displays heading Welcome, {username}! page renders correctly \n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\n    Call log:\n      - navigating to \"http://localhost:60520/home\", waiting until \"load\"\n\n\n      49 | test.describe('Home Page', () => {\n      50 |   test.beforeEach(async ({ page }) => {\n    > 51 |     await page.goto(`${baseUrl}/home`);\n         |                ^\n      52 |     await page.waitForLoadState('networkidle');\n      53 |   });\n      54 |\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:51:16\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Home-Page-home--bcae3-name-page-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Home Page \u203a form submission works correctly\" classname=\"functional.spec.ts\" time=\"2.729\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:60:7 \u203a Home Page \u203a form submission works correctly \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/home\n    Call log:\n      - navigating to \"http://localhost:60520/home\", waiting until \"load\"\n\n\n      49 | test.describe('Home Page', () => {\n      50 |   test.beforeEach(async ({ page }) => {\n    > 51 |     await page.goto(`${baseUrl}/home`);\n         |                ^\n      52 |     await page.waitForLoadState('networkidle');\n      53 |   });\n      54 |\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:51:16\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Home-Page-form-submission-works-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Navigate to /login and verify page content renders correctly\" classname=\"functional.spec.ts\" time=\"2.695\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/login\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:66:5 \u203a Navigate to /login and verify page content renders correctly \n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/login\n    Call log:\n      - navigating to \"http://localhost:60520/login\", waiting until \"load\"\n\n\n      65 | });\n      66 | test('Navigate to /login and verify page content renders correctly', async ({ page }) => {\n    > 67 |   const response = await page.goto(`${baseUrl}/login`);  \n         |                               ^\n      68 |   expect(response).not.toBeNull();  \n      69 |   expect(response!.status()).toBeLessThan(500);  \n      70 |   await page.waitForLoadState('networkidle');\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:67:31\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Navigate-to-log-a6221-e-content-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n<testcase name=\"Navigate to /register and verify page content renders correctly\" classname=\"functional.spec.ts\" time=\"2.707\">\n<system-out>\n<![CDATA[\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\test-failed-1.png]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\video.webm]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\error-context.md]]\n\n[[ATTACHMENT|test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip]]\n]]>\n</system-out>\n<error message=\"page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/register\" type=\"Error\">\n<![CDATA[  [chromium] \u203a functional.spec.ts:72:5 \u203a Navigate to /register and verify page content renders correctly \n\n    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:60520/register\n    Call log:\n      - navigating to \"http://localhost:60520/register\", waiting until \"load\"\n\n\n      71 | });\n      72 | test('Navigate to /register and verify page content renders correctly', async ({ page }) => {\n    > 73 |   const response = await page.goto(`${baseUrl}/register`);  \n         |                               ^\n      74 |   expect(response).not.toBeNull();  \n      75 |   expect(response!.status()).toBeLessThan(500);  \n      76 |   await page.waitForLoadState('networkidle');\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:73:31\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n</testsuite>\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "output_tail": ";  \n      75 |   expect(response!.status()).toBeLessThan(500);  \n      76 |   await page.waitForLoadState('networkidle');\n        at C:\\migrations\\workspace_restores\\e2e03f58-dd5c-41e5-8bc6-f7695e2705ed\\tests-20260621-100447-284a99c7\\.functional_tests\\playwright\\functional.spec.ts:73:31\n\n    attachment #1: screenshot (image/png) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\test-failed-1.png\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    attachment #2: video (video/webm) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\video.webm\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n    Error Context: test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\error-context.md\n\n    attachment #4: trace (application/zip) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n    test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n    Usage:\n\n        npx playwright show-trace test-results\\functional-Navigate-to-reg-b154c-e-content-renders-correctly-chromium\\trace.zip\n\n    \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n]]>\n</error>\n</testcase>\n</testsuite>\n</testsuites>\n\nTo open last HTML report run:\n\u001b[36m\u001b[39m\n\u001b[36m  npx playwright show-report\u001b[39m\n\u001b[36m\u001b[39m",
+        "tests_run": 9,
+        "tests_passed": 0,
+        "tests_failed": 9,
+        "executed": true,
+        "status": "failed",
+        "report_available": true,
+        "report_tool": "playwright"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+/* src/HomePage/HomePageStyle.css */
+
+/* General body styling (if not already in a global CSS file) */
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: hsl(234, 7%, 25%); /* Dark charcoal background */
+  color: #e0e0e0; /* Light gray for default text */
+}
+
+/* Main container for the Home Page */
+.home-page-container {
+  min-height: 100vh;
+  background-color: hsl(234, 7%, 25%);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Navigation bar */
+.home-page-nav {
+  width: 100%;
+  background-color: #1a222c;
+  padding: 0.5rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  height: 50px;
+}
+
+.home-page-nav .home-page-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff; /* White for title */
+}
+
+.home-page-nav .logout-button {
+  padding: 0.35rem 0.75rem;
+  background-color: #ef4444; /* red-500 */
+  color: #ffffff;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease-in-out;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.home-page-nav .logout-button:hover {
+  background-color: #dc2626; /* red-600 */
+}
+
+/* Home content card */
+.home-content-card {
+  width: 100%;
+  background-color: #1a222c;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 50px; /* Matches the nav height */
+  min-height: calc(100vh - 50px);
+  flex: 1;
+}
+
+.home-content-card .card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff; /* White for card title */
+  margin-bottom: 1rem;
+}
+
+.home-content-card .card-description {
+  font-size: 1rem;
+  color: #e0e0e0; /* Light gray for description */
+  margin-bottom: 1.5rem;
+}
+
+/* Forms list with improved responsiveness */
+.forms-list {
+  list-style: none;
+  padding: 1rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Default to 2 columns */
+  gap: 1rem;
+  width: 100%;
+  max-width: 600px; /* Default max-width for mobile */
+  box-sizing: border-box;
+}
+
+.form-item {
+  background-color: #25303f;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  border: 1px solid #5a606b;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  height: 100%;
+  min-width: 0; /* Prevents grid items from overflowing */
+  width: 100%;
+}
+
+.form-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border-color: #4a90e2;
+}
+
+.form-item-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.form-item-description {
+  font-size: 0.9rem;
+  color: #b0b8c4; /* Lighter gray for description */
+  margin-bottom: 0.75rem;
+}
+
+.go-to-form-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  cursor: pointer;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: auto;
+  width: 100%;
+  text-align: center;
+}
+
+.go-to-form-button:hover {
+  background-color: #1d4ed8; /* blue-700 */
+}
+
+/* Loading and Error messages */
+.loading-message,
+.error-message,
+.no-forms-message {
+  color: #e0e0e0;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.error-message {
+  color: #ef4444; /* red-500 */
+}
+
+/* Responsive adjustments */
+@media (min-width: 1201px) {
+  .forms-list {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1400px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .forms-list {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1100px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+  .forms-list {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 800px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page-nav,
+  .home-content-card {
+    max-width: 100%;
+    padding: 1rem;
+  }
+
+  .home-page-nav .home-page-title {
+    font-size: 1.125rem;
+  }
+
+  .home-content-card .card-title {
+    font-size: 1.25rem;
+  }
+
+  .forms-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    padding: 0.75rem;
+    max-width: 600px;
+  }
+
+  .form-item {
+    padding: 1rem;
+  }
+
+  .form-item-title {
+    font-size: 1.1rem;
+  }
+
+  .go-to-form-button {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .forms-list {
+    grid-template-columns: 1fr !important; /* Force single column on mobile */
+    gap: 0.75rem;
+    padding: 0.5rem;
+    max-width: 100%;
+  }
+
+  .form-item {
+    padding: 0.875rem;
+    margin: 0 0.5rem;
+  }
+
+  .form-item-title {
+    font-size: 1rem;
+  }
+
+  .form-item-description {
+    font-size: 0.875rem;
+  }
+
+  .go-to-form-button {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+  }
+}

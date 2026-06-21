@@ -1,0 +1,199 @@
+/* src/RegisterPage/RegisterPageStyle.css */
+
+/* General body styling (if not already in a global CSS file) */
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: hsl(234, 7%, 25%); /* Dark charcoal background */
+  color: #e0e0e0; /* Light gray for default text */
+}
+
+/* Main container for the Register Page */
+.register-page-container {
+  min-height: 100vh;
+  background-color: hsl(
+    234,
+    7%,
+    25%
+  ); /* Same as body for seamless integration */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Register card */
+.register-card {
+  width: 100%;
+  max-width: 24rem; /* Equivalent to max-w-md */
+  background-color: #1a222c; /* Darker blue-gray for card */
+  padding: 2rem; /* Equivalent to p-8 */
+  border-radius: 0.5rem; /* Equivalent to rounded-lg */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Adjusted shadow for darker theme */
+}
+
+.register-title {
+  font-size: 1.875rem; /* Equivalent to text-3xl */
+  font-weight: 700; /* Equivalent to font-bold */
+  text-align: center;
+  color: #ffffff; /* White for title */
+  margin-bottom: 1.5rem; /* Equivalent to mb-6 */
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* Equivalent to space-y-4 */
+}
+
+/* Wrapper for input and validation icon */
+.input-with-validation {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem; /* Equivalent to px-4 py-2 */
+  border: 1px solid #5a606b; /* Darker medium gray border */
+  border-radius: 0.25rem; /* Equivalent to rounded-md */
+  background-color: #25303f; /* Darker background for inputs */
+  color: #e0e0e0; /* Light gray for input text */
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input::placeholder {
+  color: #6b7280; /* Darker placeholder text color */
+  opacity: 0.7;
+}
+
+.form-input:focus {
+  border-color: #3b82f6; /* blue-500 */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5); /* blue-500 with opacity */
+}
+
+/* Validation error styling for inputs */
+.form-input.input-error {
+  border-color: #ef4444; /* Red border for error */
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.5); /* Red box shadow */
+}
+
+/* Validation error icon */
+.validation-error-icon {
+  position: absolute;
+  right: 0.5rem;
+  color: #ef4444; /* Red color for exclamation mark */
+  font-size: 1.2em;
+  cursor: help;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.1
+  ); /* Slight background for visibility */
+}
+
+/* Tooltip for the exclamation mark (using title attribute) */
+.validation-error-icon:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: #fff;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  white-space: nowrap;
+  font-size: 0.8em;
+  z-index: 10;
+  margin-bottom: 0.5rem;
+}
+
+.register-button {
+  width: 100%;
+  padding: 0.5rem 1rem; /* Equivalent to px-4 py-2 */
+  background-color: #2563eb; /* blue-600 */
+  color: #ffffff;
+  border-radius: 0.375rem; /* Equivalent to rounded-md */
+  transition: background-color 0.2s ease-in-out;
+  border: none;
+  cursor: pointer;
+}
+
+.register-button:hover {
+  background-color: #1d4ed8; /* Darker blue on hover */
+}
+
+.register-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.5),
+    0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+.register-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #6b7280; /* Medium gray when disabled */
+  color: #cccccc;
+}
+
+/* Message display */
+.message-container {
+  margin-top: 1rem; /* Equivalent to mt-4 */
+  text-align: center;
+  font-weight: 500;
+}
+
+.message-success {
+  color: #22c55e; /* green-600 */
+}
+
+.message-error {
+  color: #ef4444; /* red-600 */
+}
+
+.countdown-text {
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+/* Link to login */
+.login-link-text {
+  margin-top: 1.5rem; /* Equivalent to mt-6 */
+  text-align: center;
+  color: #9ca3af; /* gray-600 */
+}
+
+.login-link {
+  color: #3b82f6; /* blue-600 */
+  text-decoration: none; /* Remove underline */
+  transition: text-decoration 0.2s ease-in-out;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .register-card {
+    padding: 1.5rem; /* Adjust padding for smaller screens */
+  }
+  .register-title {
+    font-size: 1.5rem;
+  }
+}

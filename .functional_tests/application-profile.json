@@ -1,0 +1,342 @@
+{
+  "applicationType": "REACT_UI",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": true,
+    "mvcController": false,
+    "uiFramework": "REACT",
+    "hasUi": true,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.example.backend"
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/admin/users",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/users",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/users/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/users/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/forms",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/forms",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/forms/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/forms/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/forms/{formId}/questions",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/forms/{formId}/questions",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/forms/{formId}/questions/{questionId}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/forms/{formId}/questions/{questionId}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/answers",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/answers",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/answers/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/answers/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/answers/",
+      "source_file": "AnswerController.java",
+      "controller": "AnswerController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/answers/my-answers",
+      "source_file": "AnswerController.java",
+      "controller": "AnswerController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/answers/",
+      "source_file": "AnswerController.java",
+      "controller": "AnswerController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/signin",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/signup",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/chatbot/chat",
+      "source_file": "ChatController.java",
+      "controller": "ChatController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/chat/messages/my-messages",
+      "source_file": "ChatController.java",
+      "controller": "ChatController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/chat/messages/my-messages",
+      "source_file": "ChatController.java",
+      "controller": "ChatController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/",
+      "source_file": "FormController.java",
+      "controller": "FormController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/{id}",
+      "source_file": "FormController.java",
+      "controller": "FormController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/forms/",
+      "source_file": "FormController.java",
+      "controller": "FormController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/forms/{id}",
+      "source_file": "FormController.java",
+      "controller": "FormController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/forms/{id}",
+      "source_file": "FormController.java",
+      "controller": "FormController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/{formId}/questions/pagination-options",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/{formId}/questions/paginated",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/{formId}/questions/page",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/{formId}/questions/",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "POST",
+      "path": "/api/forms/{formId}/questions/",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/forms/{formId}/questions/{questionId}",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/forms/{formId}/questions/{questionId}",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/forms/{formId}/questions/{questionId}",
+      "source_file": "QuestionController.java",
+      "controller": "QuestionController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/test/all",
+      "source_file": "TestController.java",
+      "controller": "TestController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/test/user",
+      "source_file": "TestController.java",
+      "controller": "TestController",
+      "route_type": "rest_api"
+    },
+    {
+      "method": "GET",
+      "path": "/api/test/admin",
+      "source_file": "TestController.java",
+      "controller": "TestController",
+      "route_type": "rest_api"
+    }
+  ],
+  "uiRoutes": [
+    {
+      "route": "/",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "component": "Navigate"
+    },
+    {
+      "route": "/admin",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "component": "AdminPanel"
+    },
+    {
+      "route": "/forms/:formid/questions",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "component": "QuestionForm"
+    },
+    {
+      "route": "/home",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "component": "HomePage"
+    },
+    {
+      "route": "/login",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "component": "Navigate"
+    },
+    {
+      "route": "/register",
+      "source_file": "App.jsx",
+      "page_type": "spa_route",
+      "component": "Navigate"
+    }
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 60520,
+    "baseUrl": "http://localhost:60520"
+  }
+}
